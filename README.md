@@ -1,9 +1,17 @@
 # 👋 Hi, I'm Djibal
-- For any request regarding a private collaboration, please submit a formal request. 
+## I am working from home 🏠
 
-Creative Developer | AI & Software Engineering | Building secure, intelligent, and meaningful digital experiences. 🚀
+- After spent many years learning programming and developing software:
 
-I’m a curious developer and creative thinker building software that turns ideas into useful, scalable digital experiences.
+- Today, large language models (LLMs) have changed the game.
+
+- LLMs open doors for those who, like me, have spent years learning programming.
+
+
+- I am a creative developer specialising in AI and software engineering; I design secure, intelligent, and meaningful digital experiences.🚀
+
+
+- I’m a curious developer and creative thinker building software that turns ideas into useful, scalable digital experiences.
 
 ## About Me
 - 🔭 Building AI-powered, secure, and practical digital products
