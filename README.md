@@ -1,4 +1,5 @@
 # 👋 Hi, I'm Djibal
+- A blob from nowhere
 ## I am working from home 🏠
 
 ### Djibal's
