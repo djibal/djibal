@@ -1,12 +1,8 @@
 # 👋 Hi, I'm Djibal
 ## I am working from home 🏠
 
-- After spent many years learning programming and developing software:
-
-- Today, large language models (LLMs) have changed the game.
-
-- LLMs open doors for those who, like me, have spent years learning programming.
-
+### Djibal's
+AI Solutions Architect, Forward Deployed and advaced Engineer and Technical Product Manager.
 
 - I am a creative developer specialising in AI and software engineering; I design secure, intelligent, and meaningful digital experiences.🚀
 
