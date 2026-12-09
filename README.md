@@ -1,11 +1,11 @@
 # 👋 Hi, I'm Djibal
 - A blob from nowhere
-## I am working from home 🏠
+## working 🏠
 
 ### Djibal's
 AI Solutions Architect, Forward Deployed and advaced Engineer and Technical Product Manager.
 
-- I am a creative developer specialising in AI and software engineering; I design secure, intelligent, and meaningful digital experiences.🚀
+- Forward creative developer specialising in AI and software engineering; I design secure, intelligent, and meaningful digital experiences.🚀
 
 
 - I’m a curious developer and creative thinker building software that turns ideas into useful, scalable digital experiences.
