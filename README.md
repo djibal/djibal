@@ -3,7 +3,7 @@
 ## working 🏠
 
 ### Djibal's
-AI Solutions Architect, Forward Deployed and advaced Engineer and Technical Product Manager.
+AI Solutions Architect, Forward Deployed and Engineer and Technical Product Manager.
 
 - Forward creative developer specialising in AI and software engineering; I design secure, intelligent, and meaningful digital experiences.🚀
 
