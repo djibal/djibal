@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Djibal
 - A blob from nowhere
-## working 🏠
+## 🫂  [Workplace](https://github.com/dji-7)  🏠
 
-### Djibal's
+### Mastered
 AI Solutions Architect, Forward Deployed and Engineer and Technical Product Manager.
 
 - Forward creative developer specialising in AI and software engineering; I design secure, intelligent, and meaningful digital experiences.🚀
@@ -28,9 +28,4 @@ AI Solutions Architect, Forward Deployed and Engineer and Technical Product Mana
 Imagine → Design → Build → Test → Improve → Share
 
 I believe great software comes from curiosity, thoughtful design, and continuous iteration.
-
-## Let’s Connect
-----
-- 🫂 [dji-7 Organisation](https://github.com/dji-7)
-- [A Technology Studio](https://github.com/dji-7)
-### Build boldly - Learn constantly - Create meaningfully 
+### 🫂 [Workplace](https://github.com/dji-7)
